@@ -1,8 +1,10 @@
 class Solution {
 public:
     string replaceDigits(string s) {
-        for(int i=1;i<s.size();i=i+2){
-          s[i]=s[i-1]+(s[i]-'0');
+        int n = s.length();
+        for(int i=1; i<=n-1; i+=2){
+            int x = s[i]-'0';
+            s[i]=s[i-1] + x;
         }
         return s;
     }
